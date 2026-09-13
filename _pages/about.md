@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <span>tianjun.zhong@columbia.edu</span>&nbsp;&nbsp;|&nbsp;&nbsp;<a href='https://www.cs.jhu.edu/'>Johns Hopkins CS</a>.
+subtitle: <span>tzhong4@jhu.edu</span>&nbsp;&nbsp;|&nbsp;&nbsp;<a href='https://www.cs.jhu.edu/'>Johns Hopkins CS</a>.
 
 profile:
   align: right
